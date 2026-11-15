@@ -1,0 +1,1 @@
+Put dish photos here, named <dish-id>.jpg (e.g. kuru-fasulye.jpg).
