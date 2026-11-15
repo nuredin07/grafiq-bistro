@@ -2,7 +2,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { ArrowUp } from 'lucide-react'
 
-import { CATS, LANGS, UI } from './data/menu.TS'
+import { CATS, LANGS, UI } from './data/menu'
 import Header from './components/Header'
 import ItemCard from './components/ItemCard'
 
