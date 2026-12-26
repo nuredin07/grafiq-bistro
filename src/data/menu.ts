@@ -83,11 +83,6 @@ export const CATS: Category[] = [
     d(190, ['Chig Köfte Sushi with Chips', 'Çiğ köfte sushi me çips', 'Чиг кофте суши со чипс', 'Çiğ Köfte Çipsli Suşi'], 'wrap', '#a8442a'),
     d(190, ['Chig Köfte Dürüm with Chips', 'Çiğ köfte dürüm me çips', 'Чиг кофте дурум со чипс', 'Çiğ Köfte Çipsli Dürüm'], 'wrap', '#a8442a'),
   ] },
-  { id: 'sports', title: ['Sports Menu', 'Menu sportive', 'Спортско мени', 'Sporcu Menüsü'], items: [
-    d(460, ['Sports Menu 1', 'Menu sportive 1', 'Спортско мени 1', 'Sporcu Menüsü 1'], 'combo', '#8b3a24'),
-    d(460, ['Sports Menu 2', 'Menu sportive 2', 'Спортско мени 2', 'Sporcu Menüsü 2'], 'combo', '#c9772b'),
-    d(460, ['Sports Menu 3', 'Menu sportive 3', 'Спортско мени 3', 'Sporcu Menüsü 3'], 'combo', '#3f7d3a'),
-  ] },
   { id: 'salads', title: ['Salads', 'Sallata', 'Салати', 'Salatalar'], items: [
     d(100, ['Mixed Salad', 'Sallatë e përzier', 'Мешана салата', 'Karışık Salata'], 'salad', '#e8892e'),
     d(100, ['Shopska Salad', 'Sallatë shope', 'Шопска салата', 'Çoban Salatası'], 'salad', '#e04a2a'),
