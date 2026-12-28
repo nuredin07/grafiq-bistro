@@ -3,6 +3,7 @@ import { useEffect, useRef, useState } from 'react'
 import { ArrowUp, Clock, Instagram, MapPin, Phone } from 'lucide-react'
 
 import { CATS, LANGS, UI } from './data/menu'
+import GoogleReview from './components/GoogleReview'
 import Header from './components/Header'
 import ItemCard from './components/ItemCard'
 import { Divider, Lantern, Rosette, Tulip } from './components/Ornaments'
@@ -220,16 +221,18 @@ export default function App() {
       >
         <main id="top">
           {/* Hero */}
-          <div className="pattern relative overflow-hidden bg-wine px-5 pb-24 pt-20 text-center text-cream">
+          <div className="pattern relative overflow-hidden bg-wine px-5 pb-24 pt-10 text-center text-cream">
             <div
               aria-hidden
               className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_50%_45%,rgba(155,28,46,.85),transparent_65%)]"
             />
 
             <Lantern className="absolute left-[6%] top-0 hidden sm:block" cord={70} />
-            <Lantern className="absolute left-[16%] top-0 hidden scale-75 md:block" cord={30} delay="-1.6s" />
-            <Lantern className="absolute right-[16%] top-0 hidden scale-75 md:block" cord={40} delay="-2.4s" />
+            <Lantern className="absolute left-[16%] top-0 hidden scale-75 lg:block" cord={30} delay="-1.6s" />
+            <Lantern className="absolute right-[16%] top-0 hidden scale-75 lg:block" cord={40} delay="-2.4s" />
             <Lantern className="absolute right-[6%] top-0 hidden sm:block" cord={85} delay="-.8s" />
+
+            <GoogleReview lang={contentLang} />
 
             <div className="relative mx-auto max-w-xl">
               <Rosette className="spin-slow pointer-events-none absolute left-1/2 top-1/2 -z-0 size-[30rem] -translate-x-1/2 -translate-y-1/2 opacity-25 sm:size-[38rem]" />

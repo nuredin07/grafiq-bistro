@@ -19,7 +19,6 @@ export const IMAGES = {
   'pureli-kofte': 'pureli-kofte.png',
   'dana-yahni': 'dana-yahni.png',
   'tavuk-yahni': 'tavuk-yahni.png',
-  'iskembe-yahni': 'iskembe-yahni.png',
   'dana-eti': 'dana-eti.png',
   'acili-gulas': 'acili-gulas.png',
   'dana-gulas': 'dana-gulas.png',
@@ -35,7 +34,8 @@ export const IMAGES = {
   'kavurma': 'kavurma.png',
   'ciger': 'ciger.png',
   'turk-rulo': 'turk-rulo.png',
-  'lazanya': 'lazanya.png',
+  'sarma': 'sarma.png',
+  'balik': 'fish.png',
 
   // ---- Chig Köfte ----
   'cig-kofte-porsiyon': 'cig-porsion.png',
@@ -56,7 +56,6 @@ export const IMAGES = {
   'coban-salatasi': 'sopska-salata.png',
   'rus-salatasi': 'russian-salat.png',
   'bulgur-salatasi': 'bulgur-salat.png',
-  'tarator': 'tarator.png',
   'yunan-salatasi': 'greek-salat.png', 
   'cacik': 'cacik-salat.png',
   'ezme': 'ezme-salat.png',
@@ -77,6 +76,9 @@ export const IMAGES = {
   'islak-kek': 'islak-kek.png',
   'trilece': 'trilece.png',
   'asure': 'asure.png',
+  'baklava': 'baklava.png',
+  'soguk-baklava': 'cold-baklava.png',
+  'kabak-tatlisi': 'kabak.png',
 
   // ---- Drinks ----
   'coca-cola-330-ml': 'Coca-Cola-330ml.png',
@@ -89,5 +91,5 @@ export const IMAGES = {
   'bravo-elma-250-ml': 'bravo-apple.png',
   'bravo-seftali-250-ml': 'bravo-pjeshk.png',
   'ayran-285-ml': 'ayran.png',
+  'sprite-330-ml': 'sprite.png',
 };
-

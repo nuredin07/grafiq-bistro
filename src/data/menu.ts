@@ -56,7 +56,6 @@ export const CATS: Category[] = [
     d(250, ['Meatballs with Mash', 'Qofte me pure', 'Ќофтиња со пире', 'Püreli Köfte'], 'balls', '#8a4a2a'),
     d(250, ['Veal Stew', 'Yahni viçi', 'Телешка јахнија', 'Dana Yahni'], 'stew', '#9a4a2a'),
     d(250, ['Chicken Stew', 'Yahni pule', 'Пилешка јахнија', 'Tavuk Yahni'], 'stew', '#d0742f'),
-    d(250, ['Tripe Stew', 'Yahni tripash', 'Јахнија од шкембе', 'İşkembe Yahni'], 'stew', '#d9b98a'),
     d(530, ['Veal', 'Mish viçi', 'Телешко месо', 'Dana Eti'], 'meat', '#7a3322'),
     d(450, ['Spicy Goulash', 'Gulash djegës', 'Лут гулаш', 'Acılı Gulaş'], 'stew', '#b8261a'),
     d(400, ['Beef Goulash', 'Gulash viçi', 'Телешки гулаш', 'Dana Gulaş'], 'stew', '#a8321e'),
@@ -72,7 +71,8 @@ export const CATS: Category[] = [
     d(400, ['Kavurma', 'Kavurma', 'Каврма', 'Kavurma'], 'meat', '#6e3220'),
     d(250, ['Liver', 'Mëlçi', 'Џигер', 'Ciğer'], 'meat', '#5a2a24'),
     d(325, ['Turkish Rolls', 'Role turke', 'Турски ролати', 'Türk Rulo'], 'wrap', '#b5532a'),
-    d(325, ['Lasagna', 'Lazanja', 'Лазањи', 'Lazanya'], 'layers', '#c8502a'),
+    d(250, ['Stuffed Vine Leaves (Sarma)', 'Sarma', 'Сарма', 'Sarma'], 'wrap', '#5f6b2a'),
+    d(250, ['Fish', 'Peshk', 'Риба', 'Balık'], 'meat', '#a8a08c'),
   ] },
   { id: 'chig', title: ['Chig Köfte', 'Çiğ Köfte', 'Чиг кофте', 'Çiğ Köfte'], items: [
     d(190, ['Chig Köfte Portion', 'Porcion çiğ köfte', 'Чиг кофте порција', 'Çiğ Köfte Porsiyon'], 'chig', '#a8442a'),
@@ -88,7 +88,6 @@ export const CATS: Category[] = [
     d(100, ['Shopska Salad', 'Sallatë shope', 'Шопска салата', 'Çoban Salatası'], 'salad', '#e04a2a'),
     d(80, ['Russian Salad', 'Sallatë ruse', 'Руска салата', 'Rus Salatası'], 'dip', '#f0d8b0'),
     d(100, ['Bulgur Salad', 'Sallatë me bulgur', 'Салата од булгур', 'Bulgur Salatası'], 'dip', '#c9843a'),
-    d(100, ['Tarator', 'Tarator', 'Таратор', 'Tarator'], 'dip', '#f5f0e0'),
     d(100, ['Greek Salad', 'Sallatë greke', 'Грчка салата', 'Yunan Salatası'], 'salad', '#c8372d'),
     d(80, ['Cacık', 'Xaxik', 'Цацик', 'Cacık'], 'dip', '#f5f0e0'),
     d(80, ['Ezme', 'Ezme', 'Езме', 'Ezme'], 'dip', '#c8372d'),
@@ -109,6 +108,9 @@ export const CATS: Category[] = [
     d(100, ['Wet Cake', 'Kek i lagësht', 'Влажна торта', 'Islak Kek'], 'cake', '#6b3a22'),
     d(100, ['Trileçe', 'Trileçe', 'Трилече', 'Trileçe'], 'cake', '#f1e2c0'),
     d(130, ['Ashura', 'Ashure', 'Ашуре', 'Aşure'], 'cup', '#b98a5a'),
+    d(100, ['Baklava', 'Bakllava', 'Баклава', 'Baklava'], 'cake', '#e3a94a'),
+    d(100, ['Cold Baklava', 'Bakllava e ftohtë', 'Студена баклава', 'Soğuk Baklava'], 'cake', '#e3a94a'),
+    d(100, ['Pumpkin Dessert (Kabak)', 'Ëmbëlsirë me kungull', 'Десерт од тиква', 'Kabak Tatlısı'], 'cake', '#d9701e'),
   ] },
   { id: 'drinks', title: ['Drinks', 'Pije', 'Пијалоци', 'İçecekler'], items: [
     d(100, ['Coca-Cola 330 ml', 'Coca-Cola 330 ml', 'Coca-Cola 330 мл', 'Coca-Cola 330 ml'], 'can', '#c8102e'),
@@ -121,6 +123,7 @@ export const CATS: Category[] = [
     d(100, ['Bravo Apple 250 ml', 'Bravo mollë 250 ml', 'Браво јаболко 250 мл', 'Bravo Elma 250 ml'], 'bottle', '#7aa83a'),
     d(100, ['Bravo Peach 250 ml', 'Bravo pjeshkë 250 ml', 'Браво праска 250 мл', 'Bravo Şeftali 250 ml'], 'bottle', '#f2a65a'),
     d(100, ['Ayran 285 ml', 'Ajran 285 ml', 'Ајран 285 мл', 'Ayran 285 ml'], 'glass', '#f3f0e8'),
+    d(100, ['Sprite 330 ml', 'Sprite 330 ml', 'Спрајт 330 мл', 'Sprite 330 ml'], 'can', '#c0e0f0'),
   ] },
 ]
 
@@ -128,6 +131,8 @@ export const UI = {
   edit: ['Edit Photos', 'Ndrysho fotot', 'Уреди фотографии', 'Fotoğrafları Düzenle'],
   done: ['Done', 'U krye', 'Готово', 'Tamam'],
   cta: ['Explore Our Menu', 'Shiko menynë', 'Погледнете го менито', 'Menümüzü Keşfedin'],
+  reviewH: ['Enjoyed your meal?', 'Ju pëlqeu ushqimi?', 'Ви се допадна јадењето?', 'Yemeğinizi beğendiniz mi?'],
+  reviewCta: ['Leave us a Google review', 'Na lini një vlerësim në Google', 'Оставете ни рецензија на Google', 'Bize Google’da yorum bırakın'],
   tag: ['Turkish home cooking, served with warmth.', 'Kuzhinë turke, e shërbyer me ngrohtësi.', 'Турска домашна кујна, послужена со топлина.', 'Sıcacık sofrada Türk mutfağı.'],
   aboutH: ['Welcome to our table', 'Mirë se vini në tryezën tonë', 'Добредојдовте на нашата софра', 'Soframıza hoş geldiniz'],
   aboutP: ['Soups, stews, grills and sweets in the Turkish tradition. Pick a category above and enjoy.', 'Supa, gatime, skarë dhe ëmbëlsira sipas traditës turke. Zgjidhni një kategori sipër dhe shijoni.', 'Супи, јадења, скара и слатки според турската традиција. Изберете категорија погоре и пријатно.', 'Türk geleneğinden çorbalar, yemekler, ızgaralar ve tatlılar. Yukarıdan bir kategori seçin, afiyet olsun.'],
