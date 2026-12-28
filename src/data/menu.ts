@@ -139,7 +139,7 @@ export const UI = {
   ctH: ['Contact & Location', 'Kontakti & Vendndodhja', 'Контакт и локација', 'İletişim & Adres'],
   addr: ['Address', 'Adresa', 'Адреса', 'Adres'],
   hrsH: ['Opening hours', 'Orari', 'Работно време', 'Çalışma Saatleri'],
-  hrs: ['Daily 08:00–23:00', 'Çdo ditë 08:00–23:00', 'Секој ден 08:00–23:00', 'Her gün 08:00–23:00'],
+  hrs: ['Daily 07:00–22:00', 'Çdo ditë 07:00–22:00', 'Секој ден 07:00–22:00', 'Her gün 07:00–22:00'],
   phone: ['Phone & social', 'Telefoni & rrjetet', 'Телефон и мрежи', 'Telefon & sosyal medya'],
   foot: ['All prices in denars (DEN).', 'Çmimet në denarë (DEN).', 'Сите цени во денари (ДЕН).', 'Tüm fiyatlar denar (DEN) cinsindendir.'],
   cur: ['DEN', 'DEN', 'ДЕН', 'DEN'],
